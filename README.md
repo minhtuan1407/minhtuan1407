@@ -4,6 +4,10 @@ Repo Name: personal-expense-report
 =====================
 Repo URL: https://github.com/minhtuan1407/personal-expense-report.git
 
+Repo Name: homelab
+=====================
+Repo URL: https://github.com/minhtuan1407/homelab.git
+
 Repo Name: caddy-vpn-proxy
 =====================
 Repo URL: https://github.com/minhtuan1407/caddy-vpn-proxy.git
@@ -11,10 +15,6 @@ Repo URL: https://github.com/minhtuan1407/caddy-vpn-proxy.git
 Repo Name: opds-server
 =====================
 Repo URL: https://github.com/minhtuan1407/opds-server.git
-
-Repo Name: homelab
-=====================
-Repo URL: https://github.com/minhtuan1407/homelab.git
 
 Repo Name: caddy-public
 =====================
