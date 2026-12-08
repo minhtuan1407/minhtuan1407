@@ -4,6 +4,10 @@ Repo Name: personal-expense-report
 =====================
 Repo URL: https://github.com/minhtuan1407/personal-expense-report.git
 
+Repo Name: OpenLogi
+=====================
+Repo URL: https://github.com/minhtuan1407/OpenLogi.git
+
 Repo Name: homelab
 =====================
 Repo URL: https://github.com/minhtuan1407/homelab.git
