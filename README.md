@@ -1,12 +1,16 @@
 ![](https://github-readme-stats.vercel.app/api?username=minhtuan1407&theme=aura&hide_border=false&include_all_commits=false&count_private=true)<br/>
 
+Repo Name: homelab
+=====================
+Repo URL: https://github.com/minhtuan1407/homelab.git
+
 Repo Name: esp32-s3-hud
 =====================
 Repo URL: https://github.com/minhtuan1407/esp32-s3-hud.git
 
-Repo Name: homelab
+Repo Name: caddy-vpn-proxy
 =====================
-Repo URL: https://github.com/minhtuan1407/homelab.git
+Repo URL: https://github.com/minhtuan1407/caddy-vpn-proxy.git
 
 Repo Name: personal-expense-report
 =====================
@@ -15,10 +19,6 @@ Repo URL: https://github.com/minhtuan1407/personal-expense-report.git
 Repo Name: OpenLogi
 =====================
 Repo URL: https://github.com/minhtuan1407/OpenLogi.git
-
-Repo Name: caddy-vpn-proxy
-=====================
-Repo URL: https://github.com/minhtuan1407/caddy-vpn-proxy.git
 
 Repo Name: opds-server
 =====================
