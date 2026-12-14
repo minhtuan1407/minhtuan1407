@@ -4,17 +4,25 @@ Repo Name: homelab
 =====================
 Repo URL: https://github.com/minhtuan1407/homelab.git
 
+Repo Name: caddy-public
+=====================
+Repo URL: https://github.com/minhtuan1407/caddy-public.git
+
+Repo Name: terraform-oci-personal
+=====================
+Repo URL: https://github.com/minhtuan1407/terraform-oci-personal.git
+
 Repo Name: esp32-s3-hud
 =====================
 Repo URL: https://github.com/minhtuan1407/esp32-s3-hud.git
 
-Repo Name: caddy-vpn-proxy
-=====================
-Repo URL: https://github.com/minhtuan1407/caddy-vpn-proxy.git
-
 Repo Name: personal-expense-report
 =====================
 Repo URL: https://github.com/minhtuan1407/personal-expense-report.git
+
+Repo Name: caddy-vpn-proxy
+=====================
+Repo URL: https://github.com/minhtuan1407/caddy-vpn-proxy.git
 
 Repo Name: OpenLogi
 =====================
@@ -23,10 +31,6 @@ Repo URL: https://github.com/minhtuan1407/OpenLogi.git
 Repo Name: opds-server
 =====================
 Repo URL: https://github.com/minhtuan1407/opds-server.git
-
-Repo Name: caddy-public
-=====================
-Repo URL: https://github.com/minhtuan1407/caddy-public.git
 
 Repo Name: aibi-pocket-debug
 =====================
@@ -55,10 +59,6 @@ Repo URL: https://github.com/minhtuan1407/HappyBirthday.git
 Repo Name: register-.is-a.dev
 =====================
 Repo URL: https://github.com/minhtuan1407/register-.is-a.dev.git
-
-Repo Name: terraform-oci-personal
-=====================
-Repo URL: https://github.com/minhtuan1407/terraform-oci-personal.git
 
 Repo Name: mac-setup
 =====================
