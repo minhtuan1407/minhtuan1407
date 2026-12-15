@@ -4,13 +4,13 @@ Repo Name: homelab
 =====================
 Repo URL: https://github.com/minhtuan1407/homelab.git
 
-Repo Name: caddy-public
-=====================
-Repo URL: https://github.com/minhtuan1407/caddy-public.git
-
 Repo Name: terraform-oci-personal
 =====================
 Repo URL: https://github.com/minhtuan1407/terraform-oci-personal.git
+
+Repo Name: caddy-public
+=====================
+Repo URL: https://github.com/minhtuan1407/caddy-public.git
 
 Repo Name: esp32-s3-hud
 =====================
