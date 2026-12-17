@@ -4,6 +4,10 @@ Repo Name: homelab
 =====================
 Repo URL: https://github.com/minhtuan1407/homelab.git
 
+Repo Name: ai-job-search
+=====================
+Repo URL: https://github.com/minhtuan1407/ai-job-search.git
+
 Repo Name: terraform-oci-personal
 =====================
 Repo URL: https://github.com/minhtuan1407/terraform-oci-personal.git
