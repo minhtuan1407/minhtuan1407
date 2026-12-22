@@ -4,6 +4,10 @@ Repo Name: phonelab
 =====================
 Repo URL: https://github.com/minhtuan1407/phonelab.git
 
+Repo Name: personal-story
+=====================
+Repo URL: https://github.com/minhtuan1407/personal-story.git
+
 Repo Name: homelab
 =====================
 Repo URL: https://github.com/minhtuan1407/homelab.git
@@ -55,10 +59,6 @@ Repo URL: https://github.com/minhtuan1407/stock-scanner.git
 Repo Name: flowershop
 =====================
 Repo URL: https://github.com/minhtuan1407/flowershop.git
-
-Repo Name: personal-story
-=====================
-Repo URL: https://github.com/minhtuan1407/personal-story.git
 
 Repo Name: fund-tracking
 =====================
