@@ -1,28 +1,32 @@
 ![](https://github-stats-extended.vercel.app/api?username=minhtuan1407&theme=aura&hide_border=false&include_all_commits=false&count_private=true)<br/>
 
-Repo Name: personal-expense-report
+Repo Name: homelab
 =====================
-Repo URL: https://github.com/minhtuan1407/personal-expense-report.git
+Repo URL: https://github.com/minhtuan1407/homelab.git
 
 Repo Name: phonelab
 =====================
 Repo URL: https://github.com/minhtuan1407/phonelab.git
 
+Repo Name: immich
+=====================
+Repo URL: https://github.com/minhtuan1407/immich.git
+
+Repo Name: personal-expense-report
+=====================
+Repo URL: https://github.com/minhtuan1407/personal-expense-report.git
+
+Repo Name: monitor
+=====================
+Repo URL: https://github.com/minhtuan1407/monitor.git
+
 Repo Name: personal-story
 =====================
 Repo URL: https://github.com/minhtuan1407/personal-story.git
 
-Repo Name: homelab
-=====================
-Repo URL: https://github.com/minhtuan1407/homelab.git
-
 Repo Name: esp32-s3-hud
 =====================
 Repo URL: https://github.com/minhtuan1407/esp32-s3-hud.git
-
-Repo Name: immich
-=====================
-Repo URL: https://github.com/minhtuan1407/immich.git
 
 Repo Name: ai-job-search
 =====================
