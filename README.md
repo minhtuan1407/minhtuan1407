@@ -1,5 +1,9 @@
 ![](https://github-stats-extended.vercel.app/api?username=minhtuan1407&theme=aura&hide_border=false&include_all_commits=false&count_private=true)<br/>
 
+Repo Name: personal-expense-report
+=====================
+Repo URL: https://github.com/minhtuan1407/personal-expense-report.git
+
 Repo Name: homelab
 =====================
 Repo URL: https://github.com/minhtuan1407/homelab.git
@@ -11,10 +15,6 @@ Repo URL: https://github.com/minhtuan1407/phonelab.git
 Repo Name: immich
 =====================
 Repo URL: https://github.com/minhtuan1407/immich.git
-
-Repo Name: personal-expense-report
-=====================
-Repo URL: https://github.com/minhtuan1407/personal-expense-report.git
 
 Repo Name: monitor
 =====================
